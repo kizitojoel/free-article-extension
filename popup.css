@@ -1,0 +1,107 @@
+:root {
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --accent: #2563eb;
+  --accent-fg: #ffffff;
+  --warn-bg: #fff7ed;
+  --warn-border: #fdba74;
+  --warn-fg: #9a3412;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1f2023;
+    --fg: #f3f4f6;
+    --muted: #9ca3af;
+    --border: #34363b;
+    --accent: #3b82f6;
+    --warn-bg: #3a2a1a;
+    --warn-border: #7c4a1e;
+    --warn-fg: #fed7aa;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  width: 300px;
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--fg);
+  font-size: 13px;
+}
+
+header {
+  padding: 12px 14px 8px;
+  border-bottom: 1px solid var(--border);
+}
+h1 { font-size: 14px; margin: 0 0 4px; }
+.url {
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+main { padding: 10px 14px; }
+
+.services { display: flex; flex-direction: column; gap: 6px; }
+
+.btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--fg);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+}
+.btn:hover { border-color: var(--accent); }
+.btn:active { transform: translateY(1px); }
+.btn .sub { font-weight: 400; color: var(--muted); font-size: 10.5px; margin-top: 2px; }
+.btn:disabled { opacity: 0.6; cursor: progress; }
+
+.btn-primary { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); }
+.btn-primary .sub { color: rgba(255,255,255,0.8); }
+
+.lastresort {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--border);
+}
+.btn-warn {
+  background: var(--warn-bg);
+  border-color: var(--warn-border);
+  color: var(--warn-fg);
+}
+.btn-warn .sub { color: var(--warn-fg); opacity: 0.8; }
+
+footer {
+  padding: 10px 14px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+footer label { color: var(--muted); font-size: 11px; }
+select {
+  background: var(--bg);
+  color: var(--fg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 3px 6px;
+  font-size: 12px;
+}
+
+.disabled-note { color: var(--muted); font-size: 11px; padding: 6px 2px; }

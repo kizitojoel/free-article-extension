@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Free Article Reader</h1>
+      <p id="current-url" class="url" title="">…</p>
+    </header>
+
+    <main>
+      <div id="services" class="services"><!-- buttons injected by popup.js --></div>
+
+      <div class="lastresort">
+        <button id="archive-now" class="btn btn-warn">
+          🔨 Archive it now
+          <span class="sub">slower · creates a fresh snapshot</span>
+        </button>
+      </div>
+    </main>
+
+    <footer>
+      <label for="mirror">archive.today mirror</label>
+      <select id="mirror"><!-- options injected by popup.js --></select>
+    </footer>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
